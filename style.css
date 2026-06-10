@@ -1,0 +1,48 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.what-it-is p{
+   color: white;
+   font-size: 40px;
+   padding: 40px;
+   
+}
+.what-it-is{
+    background-color: black;
+}
+.what-can-you-do p{
+    color: white;
+    font-size: 40px;
+    text-align: center;
+}
+.what-can-you-do{
+    background-color: black;
+}
+.how-you-can-there p{
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding: 40px;
+}
+.how-you-can-there{
+    background-color: black;
+}
+.img{
+    display: flex;
+    justify-content: space-between;
+
+}
+.img1{
+    width: 450px;
+    height: 400px;
+}
+.img2{
+    width: 450px;
+    height: 400px;
+}
+.img3{
+    width: 450px;
+    height: 400px;
+}
